@@ -115,6 +115,8 @@ def write_csv_with_publish_date(uploaded_file, output_path: Path, publish_date: 
     semester_index = header.index("Semester") if "Semester" in header else None
     sgpa_index = header.index("sgpa") if "sgpa" in header else None
     sgpa_indexes = {roman: ensure_column(header, column) for roman, column in SGPA_COLUMNS}
+    # URN / Enrollment No. may be missing or blank: show "--" on the card.
+    id_indexes = [ensure_column(header, column) for column in ("URN", "ERN")]
 
     updated_rows = [header]
     for row in rows[1:]:
@@ -129,7 +131,7 @@ def write_csv_with_publish_date(uploaded_file, output_path: Path, publish_date: 
             if is_zero(row[incentive_index]):
                 row[incentive_index] = "--"
 
-        for index in sgpa_indexes.values():
+        for index in [*sgpa_indexes.values(), *id_indexes]:
             if not row[index].strip():
                 row[index] = "--"
 
