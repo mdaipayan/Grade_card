@@ -176,8 +176,8 @@ Marks \% = (CGPA-0.75)$\times$10
 \vspace{0.25cm}}
 }{}
 
-\IfSubStr{\Programme}{Bachelor of Architecture}{
-\flushleft\footnotesize{Grade Points for Grade: O = 10, A+ = 9, A = 8, B+ = 7, B = 6, C = 6, P = 5, F = 0 (Fail), AB = 0 (Absent) \\ 
+\IfSubStr{\Programme}{Arch}{% Matches B. Arch. and Bachelor of Architecture
+\flushleft\footnotesize{Grade Points for Grade: O = 10, A+ = 9, A = 8, B+ = 7, B = 6, P = 5, F = 0 (Fail), AB = 0 (Absent) \\ 
 Credit Points $=$ Grade Point $\times$ Course Credit\\
 SGPA $=$ ($\sum$ Credit\hspace{1mm}Points\hspace{1mm} $+$\hspace{1mm} Incentive)/ $\sum$ Course\hspace{1mm} Credit \hspace{2mm}\\
 CGPA $=$ $\sum$(Semesterwise\hspace{1mm}Total\hspace{1mm}Credit\hspace{1mm}$\times$\hspace{1mm} SGPA)/ $\sum$ Semesterwise\hspace{1mm}Total\hspace{1mm}Credit\\
@@ -242,12 +242,12 @@ SGPA & \sgpaOne & \sgpaSecond & \sgpaThird & \sgpaFourth & \sgpaFifth & \sgpaSix
 }{}
 
 % -------- B. Arch --------
-\IfSubStr{\Programme}{Bachelor of Architecture}{
+\IfSubStr{\Programme}{Arch}{% Matches B. Arch. and Bachelor of Architecture
 \begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|}
 \hline
 Semester & I & II & III & IV & V & VI & VII & VIII & IX & X \\
 \hline
-SGPA & \sgpaOne & \sgpaSecond & \sgpaThird & \sgpaFourth & -- & -- & -- & -- & -- & -- \\
+SGPA & \sgpaOne & \sgpaSecond & \sgpaThird & \sgpaFourth & \sgpaFifth & \sgpaSixth & \sgpaSeventh & \sgpaEighth & \sgpaNinth & \sgpaTenth \\
 \hline
 \end{tabular}
 }{}
